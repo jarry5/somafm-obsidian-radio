@@ -1,0 +1,15 @@
+{
+  "name": "somafm-radio",
+  "version": "1.1.1",
+  "description": "Unofficial SomaFM radio player for Obsidian.",
+  "main": "main.js",
+  "scripts": {
+    "build": "node --check main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jarry5/somafm-obsidian-radio.git"
+  },
+  "author": "jarry5",
+  "license": "MIT"
+}

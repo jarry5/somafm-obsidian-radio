@@ -1,4 +1,4 @@
-.personal-radio { --radio-accent: var(--interactive-accent); padding: 16px !important; }
+.view-content.personal-radio { --radio-accent: var(--interactive-accent); padding: 16px; }
 .personal-radio .radio-header, .personal-radio .radio-list-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .personal-radio .radio-header h3, .personal-radio .radio-list-heading h4 { margin: 0; }
 .personal-radio .radio-header { margin-bottom: 14px; }
