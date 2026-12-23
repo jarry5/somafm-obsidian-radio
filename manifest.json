@@ -1,0 +1,10 @@
+{
+  "id": "somafm-radio",
+  "name": "SomaFM Radio",
+  "version": "1.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Listen to SomaFM radio stations with favorites, live track history, auto-reconnect, sleep timer, and status bar controls.",
+  "author": "jarry5",
+  "authorUrl": "https://github.com/jarry5",
+  "isDesktopOnly": false
+}

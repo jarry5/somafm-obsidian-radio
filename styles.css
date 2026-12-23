@@ -1,0 +1,65 @@
+.personal-radio { --radio-accent: var(--interactive-accent); padding: 16px !important; }
+.personal-radio .radio-header, .personal-radio .radio-list-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.personal-radio .radio-header h3, .personal-radio .radio-list-heading h4 { margin: 0; }
+.personal-radio .radio-header { margin-bottom: 14px; }
+.personal-radio .radio-controls, .personal-radio .radio-station-actions { display: flex; gap: 2px; flex-shrink: 0; }
+.personal-radio .radio-icon-button { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; padding: 5px; color: var(--text-muted); background: transparent; box-shadow: none; border-radius: 8px; cursor: pointer; }
+.personal-radio .radio-icon-button:hover:not(:disabled) { color: var(--text-normal); background: var(--background-modifier-hover); }
+.personal-radio .radio-icon-button:disabled { opacity: .4; cursor: default; }
+.personal-radio .radio-icon-button svg { width: 16px; height: 16px; }
+.personal-radio .radio-icon-button.is-favorite { color: var(--color-yellow, #e8b759); }
+.personal-radio .radio-icon-button.is-favorite svg { fill: currentColor; }
+.personal-radio .radio-icon-button.is-playing { color: var(--radio-accent); }
+.personal-radio .radio-icon-button.is-active { color: var(--radio-accent); background: var(--background-modifier-hover); }
+.personal-radio .radio-sleep-label { font-size: 10px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; }
+.personal-radio .radio-current-slot { min-height: 18px; }
+.personal-radio .radio-current { display: flex; align-items: center; gap: 10px; padding: 10px; border: 1px solid var(--background-modifier-border); border-radius: 12px; background: var(--background-secondary); }
+.personal-radio .radio-current-art { width: 56px; height: 56px; border-radius: 8px; object-fit: cover; background: var(--background-modifier-hover); flex-shrink: 0; }
+.personal-radio .radio-current-info, .personal-radio .radio-station-info, .personal-radio .radio-track-info { min-width: 0; flex: 1; }
+.personal-radio .radio-eyebrow { color: var(--radio-accent); font-size: 10px; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
+.personal-radio .radio-current-title, .personal-radio .radio-station-title { font-weight: 650; line-height: 1.3; overflow-wrap: anywhere; }
+.personal-radio .radio-meta, .personal-radio .radio-station-listeners, .personal-radio .radio-track-album { color: var(--text-muted); font-size: 11px; }
+.personal-radio .radio-history { margin: 0 0 18px; border-bottom: 1px solid var(--background-modifier-border); padding-bottom: 12px; }
+.personal-radio .radio-history summary { cursor: pointer; font-weight: 600; font-size: 13px; color: var(--text-normal); }
+.personal-radio .radio-tracks { list-style: none; margin: 10px 0 0; padding: 0; max-height: 270px; overflow-y: auto; }
+.personal-radio .radio-tracks li { display: flex; gap: 8px; padding: 6px 0; line-height: 1.35; }
+.personal-radio .radio-track-time { flex: 0 0 48px; color: var(--text-faint); font-size: 10px; padding-top: 2px; }
+.personal-radio .radio-tracks li:first-child .radio-track-time { color: var(--radio-accent); font-weight: 700; }
+.personal-radio .radio-track-title { font-size: 12px; overflow-wrap: anywhere; }
+.personal-radio .radio-list-heading { margin-bottom: 10px; }
+.personal-radio .radio-count { color: var(--text-muted); font-size: 11px; background: var(--background-secondary); padding: 2px 7px; border-radius: 10px; }
+.personal-radio .radio-search { display: block; width: 100%; margin-bottom: 8px; }
+.personal-radio .radio-filter.setting-item { display: flex; align-items: center; gap: 8px; min-height: 38px; margin: 0 0 10px; padding: 6px 10px; border: 1px solid var(--background-modifier-border); border-radius: 10px; background: var(--background-primary); }
+.personal-radio .radio-filter .setting-item-info { margin: 0; padding: 0; }
+.personal-radio .radio-filter .setting-item-control { display: flex; align-items: center; gap: 8px; padding: 0; flex-shrink: 0; }
+.personal-radio .radio-sort-select { font-size: 12px; max-width: 132px; height: 26px; padding: 0 6px; }
+.personal-radio .radio-station-list { display: flex; flex-direction: column; gap: 7px; }
+.personal-radio .radio-station { display: flex; align-items: flex-start; gap: 10px; padding: 9px; border: 1px solid var(--background-modifier-border); border-radius: 10px; background: var(--background-primary); cursor: pointer; }
+.personal-radio .radio-station:focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: 2px; }
+.personal-radio .radio-station:hover { background: var(--background-secondary); }
+.personal-radio .radio-station.is-current { border-color: var(--radio-accent); }
+.personal-radio .radio-station-art { width: 50px; height: 50px; border-radius: 7px; object-fit: cover; background: var(--background-modifier-hover); flex-shrink: 0; }
+.personal-radio .radio-station-art.is-unavailable, .personal-radio .radio-current-art.is-unavailable { opacity: .3; }
+.personal-radio .radio-station-description { color: var(--text-muted); font-size: 11px; line-height: 1.4; margin-top: 3px; overflow-wrap: anywhere; }
+.personal-radio .radio-station-listeners { display: flex; align-items: center; gap: 4px; margin-top: 6px; }
+.personal-radio .radio-users-icon, .personal-radio .radio-users-icon svg { display: inline-flex; width: 12px; height: 12px; }
+.personal-radio .radio-station-actions { flex-direction: column; gap: 2px; }
+.personal-radio .radio-empty { color: var(--text-muted); font-size: 12px; }
+.personal-radio .radio-playback { display: flex; align-items: center; gap: 6px; margin: 10px 0 18px; padding: 7px 9px; border: 1px solid var(--background-modifier-border); border-radius: 10px; background: var(--background-primary); }
+.personal-radio .radio-playback .radio-pause-button { width: 32px; height: 32px; color: var(--text-on-accent); background: var(--interactive-accent); border-radius: 50%; flex-shrink: 0; }
+.personal-radio .radio-playback .radio-pause-button:hover:not(:disabled) { color: var(--text-on-accent); background: var(--interactive-accent-hover); }
+.personal-radio .radio-playback .radio-pause-button:disabled { opacity: .4; cursor: default; }
+.personal-radio .radio-volume-button { width: 26px; height: 26px; padding: 4px; flex-shrink: 0; }
+.personal-radio input.radio-volume-slider { appearance: none; -webkit-appearance: none; flex: 1; min-width: 30px; height: 20px; margin: 0; padding: 0; border: 0; background: transparent; box-shadow: none; cursor: pointer; }
+.personal-radio input.radio-volume-slider::-webkit-slider-runnable-track { height: 4px; border: 0; border-radius: 4px; background: linear-gradient(to right, var(--interactive-accent) var(--radio-volume-percent), var(--background-modifier-border) var(--radio-volume-percent)); }
+.personal-radio input.radio-volume-slider::-webkit-slider-thumb { appearance: none; -webkit-appearance: none; width: 12px; height: 12px; margin-top: -4px; border: 0; border-radius: 50%; background: var(--interactive-accent); box-shadow: none; }
+.personal-radio input.radio-volume-slider:focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: 5px; }
+.personal-radio .radio-volume-value { min-width: 32px; color: var(--text-muted); font-size: 11px; text-align: right; font-variant-numeric: tabular-nums; flex-shrink: 0; }
+.personal-radio .radio-compact-action, .personal-radio .radio-sleep-button { width: 28px; height: 28px; padding: 4px; flex-shrink: 0; }
+.personal-radio .radio-list-title { display: flex; align-items: center; gap: 8px; }
+
+.radio-status-bar { display: inline-flex; align-items: center; gap: 5px; max-width: 260px; cursor: pointer; }
+.radio-status-bar-icon { display: inline-flex; align-items: center; color: var(--text-muted); }
+.radio-status-bar-icon:hover { color: var(--text-normal); }
+.radio-status-bar-icon svg { width: 13px; height: 13px; }
+.radio-status-bar-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
