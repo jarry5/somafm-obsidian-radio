@@ -55,11 +55,9 @@ MIT — see [LICENSE](./LICENSE).
 
 ---
 
-# SomaFM Radio для Obsidian (Русский)
+# SomaFM Radio для Obsidian
 
 Неофициальный радиоплеер для прослушивания станций [SomaFM](https://somafm.com/) прямо в Obsidian.
-
-> Плагин **не связан с SomaFM**. Учитывайте условия использования сервиса: https://somafm.com/legal/tos.html.
 
 ## Возможности
 
@@ -91,12 +89,12 @@ MIT — see [LICENSE](./LICENSE).
 
 ## Установка
 
-### Из каталога Community Plugins (после ревью)
+### Из каталога Community Plugins
 1. Откройте **Настройки → Сторонние плагины → Обзор**.
 2. Найдите **SomaFM Radio**.
 3. Нажмите **Установить**, затем **Включить**.
 
-### Через BRAT (бета / ранний доступ)
+### Через BRAT
 1. Установите плагин **BRAT** из каталога сторонних плагинов.
 2. Добавьте `jarry5/somafm-obsidian-radio`.
 3. Включите **SomaFM Radio**.
