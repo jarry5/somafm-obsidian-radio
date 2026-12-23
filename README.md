@@ -13,6 +13,7 @@ An unofficial radio player for listening to [SomaFM](https://somafm.com/) statio
 - Per-station Play/Pause buttons (great on mobile and touchpads), Mute toggle, Copy current track, Sleep timer (15 / 30 / 60 min), and a compact status bar mini-player on desktop.
 - Remembers the last selected station (without auto-playing), volume, mute state, favorites, sort order, and a compacted local catalog cache.
 - Lightweight DOM updates — artwork and search focus stay intact during updates.
+- Built-in UI localization (auto-follows Obsidian or selectable in Settings): English, Русский, Français, Español, Deutsch, Português, 简体中文, 日本語.
 
 ## Commands
 
@@ -68,6 +69,7 @@ MIT — see [LICENSE](./LICENSE).
 - Кнопки Play/Pause на карточках станций (удобно и на мобильных/тачпаде), Mute, копирование текущего трека, таймер сна (15 / 30 / 60 мин) и компактный мини-плеер в статус-баре (на десктопе).
 - Запоминает последнюю станцию (без автозапуска), громкость, mute, избранное, сортировку и компактный кэш каталога.
 - Точечное обновление DOM — обложки и фокус в поиске не сбрасываются при обновлениях.
+- Поддержка 8 языков интерфейса (авто по языку Obsidian или вручную в настройках): English, Русский, Français, Español, Deutsch, Português, 简体中文, 日本語.
 
 ## Команды
 

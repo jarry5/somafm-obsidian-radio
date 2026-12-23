@@ -1,6 +1,6 @@
 {
   "name": "somafm-radio",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Unofficial SomaFM radio player for Obsidian.",
   "main": "main.js",
   "scripts": {
